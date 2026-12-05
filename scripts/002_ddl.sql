@@ -164,12 +164,13 @@ CREATE TABLE MATRICULA
 --- NOTA ---
 CREATE TABLE NOTA 
 (
-    cod_nota SERIAL,
-    nota_obtida DECIMAL(4,2) NOT NULL CHECK(nota_obtida >= 0 AND nota_obtida <= 10),
+    cod_matricula INTEGER NOT NULL,
+    num_avaliacao SMALLINT NOT NULL CHECK(num_avaliacao > 0),
+    nota_obtida DECIMAL (4,2) NOT NULL CHECK(nota_obtida BETWEEN 0 AND 10),
     data_avaliacao DATE NOT NULL,
-    cod_matricula INTEGER NOT NULL, 
+    tipo_avaliacao VARCHAR(50) NOT NULL CHECK(tipo_avaliacao IN ('Prova', 'Recuperacao', 'Final')),
 
-    PRIMARY KEY(cod_nota),
+    PRIMARY KEY(cod_matricula, num_avaliacao),
     FOREIGN KEY(cod_matricula) REFERENCES MATRICULA(cod_matricula)
 );
 

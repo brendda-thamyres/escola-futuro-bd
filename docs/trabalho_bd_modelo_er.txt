@@ -1,45 +1,46 @@
-Empregado(matrícula_emp, nome, cpf, rg, e-mail, telefone, senha
-	  Bairro, UF, cidade, logradouro, CEP, complemento)
+Empregado([PK]matricula_emp, nome, cpf, rg, email, senha, telefone,
+	  logradouro, complemento, bairro, cidade, uf, cep)
 
 
 
+Aluno([PK]matricula_al, nome, cpf, rg, email, senha,
+	  logradouro, complemento, bairro, cidade, uf, cep)
 
-Aluno([PK]matrícula_al, senha, e-mail, nome, cpf, rg, complemento, 	bairro, uf, cidade, logradouro, cep)
-
-Aluno_telefone(matricula_al [FK Aluno], telefone)
-
-
-
-Matrícula([PK, FK1]cod_matricula, data pagamento, status pagamento,   	  data_pagamento matricula, valor pagamento, codigo_trm[FK2], [FK3]matricula_al)
+Aluno_Telefone([PK, FK Aluno]matricula_al, [PK]telefone)
 
 
 
-Certificado([pk]cod_certificado, [FK]cod_matricula, data_emissao)
+Matricula([PK]cod_matricula, data_matricula, valor_pagamento, data_pagamento, status_pagamento,
+	  [FK1 Turma]codigo_trm, [FK2 Aluno]matricula_al)
+	  UNIQUE (matricula_al, codigo_trm)
 
 
 
-Nota([PK]cod_nota, nota obtida, data avaliação, [FK]cod_matricula)
+Certificado([PK]cod_certificado, data_emissao, [FK Matricula]cod_matricula)
+	  UNIQUE (cod_matricula)
 
 
 
-Turma(código_trm, numero vagas, conteudo_pragmatico, data 	termino, data_inicio, data termino, valor, [fk1]codigo_crs, [fk2]codigo_mdl, [fk3]matricula_pfs)
+Nota([PK, FK Matricula]cod_matricula, [PK]num_avaliacao, nota_obtida, data_avaliacao, tipo_avaliacao)
 
 
 
-Professor(matrícula_pfs, nome, cpf, rg, email, telefone, 	data_admissão, 	senha,  cidade, uf, bairro, logradouro, 	complemento, cep)
-
-Formação(num_formacao, matrícula_pfs ,nomecurso, 	area_conhecimento,ano_inicio, ano conclusão, instituição, 	nivel_titulação)
-
-
-
-Curso(código_crs, nomec)
-
-módulo(código_mdl, descricao)
-
-curso_modulo(codigo_crs, codigo_mdl, numero_modulo, 				carga_horaria)
+Turma([PK]codigo_trm, numero_vagas, conteudo_programatico, data_inicio, data_termino, valor,
+	  [FK1 Curso_Modulo]codigo_crs, [FK1 Curso_Modulo]codigo_mdl, [FK2 Professor]matricula_pfs)
 
 
 
+Professor([PK]matricula_pfs, nome, cpf, rg, email, senha, telefone, data_admissao,
+	  logradouro, complemento, bairro, cidade, uf, cep)
+
+Formacao([PK, FK Professor]matricula_pfs, [PK]num_formacao, nome_curso, area_conhecimento,
+	  ano_inicio, ano_conclusao, instituicao, nivel_titulacao)
 
 
 
+Curso([PK]codigo_crs, nome_curso)
+
+Modulo([PK]codigo_mdl, descricao)
+
+Curso_Modulo([PK, FK1 Curso]codigo_crs, [PK, FK2 Modulo]codigo_mdl, numero_modulo, carga_horaria)
+	  UNIQUE (codigo_crs, numero_modulo)

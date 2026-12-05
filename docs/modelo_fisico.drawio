@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="modelo_fisico" name="Modelo Físico">
-        <mxGraphModel dx="922" dy="627" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1400" math="0" shadow="0">
+        <mxGraphModel dx="1640" dy="471" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1400" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -120,7 +120,7 @@
                         <mxRectangle height="56" width="170" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_formacao_num_formacao_2" parent="r_formacao_num_formacao" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="INTERGER&lt;div&gt;SMALLINT&lt;/div&gt;" vertex="1">
+                <mxCell id="r_formacao_num_formacao_2" parent="r_formacao_num_formacao" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="INTEGER&lt;div&gt;SMALLINT&lt;/div&gt;" vertex="1">
                     <mxGeometry height="56" width="120" x="230" as="geometry">
                         <mxRectangle height="56" width="120" as="alternateBounds"/>
                     </mxGeometry>
@@ -1132,33 +1132,33 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="t_nota" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Nota" vertex="1">
-                    <mxGeometry height="134" width="480" x="1240" y="338" as="geometry"/>
+                    <mxGeometry height="150" width="480" x="1240" y="338" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_nota_cod_nota" parent="t_nota" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="30" as="geometry"/>
+                    <mxGeometry height="42" width="480" y="30" as="geometry"/>
                 </mxCell>
-                <mxCell id="r_nota_cod_nota_0" parent="r_nota_cod_nota" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="60" as="geometry">
-                        <mxRectangle height="26" width="60" as="alternateBounds"/>
+                <mxCell id="r_nota_cod_nota_0" parent="r_nota_cod_nota" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="PK, FK&lt;div&gt;PK&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="42" width="60" as="geometry">
+                        <mxRectangle height="42" width="60" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_nota_cod_nota_1" parent="r_nota_cod_nota" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=5;" value="cod_nota" vertex="1">
-                    <mxGeometry height="26" width="170" x="60" as="geometry">
-                        <mxRectangle height="26" width="170" as="alternateBounds"/>
+                <mxCell id="r_nota_cod_nota_1" parent="r_nota_cod_nota" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=5;" value="cod_matricula&lt;div&gt;num_avaliacao&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="42" width="170" x="60" as="geometry">
+                        <mxRectangle height="42" width="170" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_nota_cod_nota_2" parent="r_nota_cod_nota" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="SERIAL" vertex="1">
-                    <mxGeometry height="26" width="120" x="230" as="geometry">
-                        <mxRectangle height="26" width="120" as="alternateBounds"/>
+                <mxCell id="r_nota_cod_nota_2" parent="r_nota_cod_nota" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="INTEGER&lt;div&gt;SMALLINT&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="42" width="120" x="230" as="geometry">
+                        <mxRectangle height="42" width="120" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_nota_cod_nota_3" parent="r_nota_cod_nota" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=2;" value="NOT NULL" vertex="1">
-                    <mxGeometry height="26" width="130" x="350" as="geometry">
-                        <mxRectangle height="26" width="130" as="alternateBounds"/>
+                <mxCell id="r_nota_cod_nota_3" parent="r_nota_cod_nota" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=2;" value="NOT NULL&lt;div&gt;NOT NULL&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="42" width="130" x="350" as="geometry">
+                        <mxRectangle height="42" width="130" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_nota_nota_obtida" parent="t_nota" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="56" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="72" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_nota_nota_obtida_0" parent="r_nota_nota_obtida" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
@@ -1181,7 +1181,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_nota_data_avaliacao" parent="t_nota" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="82" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="98" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_nota_data_avaliacao_0" parent="r_nota_data_avaliacao" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
@@ -1204,19 +1204,19 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_nota_cod_matricula" parent="t_nota" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="108" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="124" as="geometry"/>
                 </mxCell>
-                <mxCell id="r_nota_cod_matricula_0" parent="r_nota_cod_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="FK" vertex="1">
+                <mxCell id="r_nota_cod_matricula_0" parent="r_nota_cod_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
                         <mxRectangle height="26" width="60" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_nota_cod_matricula_1" parent="r_nota_cod_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="cod_matricula" vertex="1">
+                <mxCell id="r_nota_cod_matricula_1" parent="r_nota_cod_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="tipo_avaliacao" vertex="1">
                     <mxGeometry height="26" width="170" x="60" as="geometry">
                         <mxRectangle height="26" width="170" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_nota_cod_matricula_2" parent="r_nota_cod_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="INTEGER" vertex="1">
+                <mxCell id="r_nota_cod_matricula_2" parent="r_nota_cod_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="VARCHAR(50)" vertex="1">
                     <mxGeometry height="26" width="120" x="230" as="geometry">
                         <mxRectangle height="26" width="120" as="alternateBounds"/>
                     </mxGeometry>
@@ -1226,28 +1226,28 @@
                         <mxRectangle height="26" width="130" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="t_certificado" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Certificado" vertex="1">
-                    <mxGeometry height="108" width="480" x="1240" y="532" as="geometry"/>
+                <mxCell id="t_certificado" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=0;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#f8cecc;strokeColor=#b85450;bottom=1;columnLines=1;" value="Certificado" vertex="1">
+                    <mxGeometry height="134" width="480" x="1250" y="532" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_certificado_cod_certificado" parent="t_certificado" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;html=1;" value="" vertex="1">
                     <mxGeometry height="26" width="480" y="30" as="geometry"/>
                 </mxCell>
-                <mxCell id="r_certificado_cod_certificado_0" parent="r_certificado_cod_certificado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="PK" vertex="1">
+                <mxCell id="r_certificado_cod_certificado_0" parent="r_certificado_cod_certificado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=1;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="PK" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
                         <mxRectangle height="26" width="60" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_certificado_cod_certificado_1" parent="r_certificado_cod_certificado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=5;" value="cod_certificado" vertex="1">
+                <mxCell id="r_certificado_cod_certificado_1" parent="r_certificado_cod_certificado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=1;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=5;" value="cod_certificado" vertex="1">
                     <mxGeometry height="26" width="170" x="60" as="geometry">
                         <mxRectangle height="26" width="170" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_certificado_cod_certificado_2" parent="r_certificado_cod_certificado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="SERIAL" vertex="1">
+                <mxCell id="r_certificado_cod_certificado_2" parent="r_certificado_cod_certificado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=1;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="SERIAL" vertex="1">
                     <mxGeometry height="26" width="120" x="230" as="geometry">
                         <mxRectangle height="26" width="120" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="r_certificado_cod_certificado_3" parent="r_certificado_cod_certificado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=2;" value="NOT NULL" vertex="1">
+                <mxCell id="r_certificado_cod_certificado_3" parent="r_certificado_cod_certificado" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=1;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=2;" value="NOT NULL" vertex="1">
                     <mxGeometry height="26" width="130" x="350" as="geometry">
                         <mxRectangle height="26" width="130" as="alternateBounds"/>
                     </mxGeometry>
@@ -1294,6 +1294,29 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_certificado_cod_matricula_3" parent="r_certificado_cod_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=2;" value="NOT NULL, UNIQUE" vertex="1">
+                    <mxGeometry height="26" width="130" x="350" as="geometry">
+                        <mxRectangle height="26" width="130" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="aBEDWY8Rei0KhkrDnc85-24" parent="t_certificado" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;html=1;" vertex="1">
+                    <mxGeometry height="26" width="480" y="108" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBEDWY8Rei0KhkrDnc85-25" parent="aBEDWY8Rei0KhkrDnc85-24" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" vertex="1">
+                    <mxGeometry height="26" width="60" as="geometry">
+                        <mxRectangle height="26" width="60" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="aBEDWY8Rei0KhkrDnc85-26" parent="aBEDWY8Rei0KhkrDnc85-24" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=5;" vertex="1">
+                    <mxGeometry height="26" width="170" x="60" as="geometry">
+                        <mxRectangle height="26" width="170" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="aBEDWY8Rei0KhkrDnc85-27" parent="aBEDWY8Rei0KhkrDnc85-24" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" vertex="1">
+                    <mxGeometry height="26" width="120" x="230" as="geometry">
+                        <mxRectangle height="26" width="120" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="aBEDWY8Rei0KhkrDnc85-28" parent="aBEDWY8Rei0KhkrDnc85-24" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=2;" vertex="1">
                     <mxGeometry height="26" width="130" x="350" as="geometry">
                         <mxRectangle height="26" width="130" as="alternateBounds"/>
                     </mxGeometry>
