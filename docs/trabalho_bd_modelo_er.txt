@@ -1,0 +1,45 @@
+Empregado(matrícula_emp, nome, cpf, rg, e-mail, telefone, senha
+	  Bairro, UF, cidade, logradouro, CEP, complemento)
+
+
+
+
+Aluno([PK]matrícula_al, senha, e-mail, nome, cpf, rg, complemento, 	bairro, uf, cidade, logradouro, cep)
+
+Aluno_telefone(matricula_al [FK Aluno], telefone)
+
+
+
+Matrícula([PK, FK1]cod_matricula, data pagamento, status pagamento,   	  data_pagamento matricula, valor pagamento, codigo_trm[FK2], [FK3]matricula_al)
+
+
+
+Certificado([pk]cod_certificado, [FK]cod_matricula, data_emissao)
+
+
+
+Nota([PK]cod_nota, nota obtida, data avaliação, [FK]cod_matricula)
+
+
+
+Turma(código_trm, numero vagas, conteudo_pragmatico, data 	termino, data_inicio, data termino, valor, [fk1]codigo_crs, [fk2]codigo_mdl, [fk3]matricula_pfs)
+
+
+
+Professor(matrícula_pfs, nome, cpf, rg, email, telefone, 	data_admissão, 	senha,  cidade, uf, bairro, logradouro, 	complemento, cep)
+
+Formação(num_formacao, matrícula_pfs ,nomecurso, 	area_conhecimento,ano_inicio, ano conclusão, instituição, 	nivel_titulação)
+
+
+
+Curso(código_crs, nomec)
+
+módulo(código_mdl, descricao)
+
+curso_modulo(codigo_crs, codigo_mdl, numero_modulo, 				carga_horaria)
+
+
+
+
+
+
