@@ -148,13 +148,18 @@ CREATE TABLE MATRICULA
     data_matricula DATE NOT NULL,
     valor_pagamento DECIMAL(10,2) NOT NULL CHECK(valor_pagamento >= 0),
     data_pagamento DATE NULL,
-    status_pagamento VARCHAR(20) NOT NULL,
+    status_pagamento VARCHAR(20) 
+        DEFAULT 'Pendente' 
+        NOT NULL 
+        CHECK(status_pagamento IN ('Aprovado', 'Pendente', 'Cancelado')),
     codigo_trm INTEGER NOT NULL,
     matricula_al INTEGER NOT NULL,
 
     UNIQUE(matricula_al, codigo_trm),
 
     CHECK(data_pagamento >= data_matricula),
+    CONSTRAINT ck_matricula_se_pagamento_aprovado
+        CHECK(status_pagamento != 'Aprovado' OR data_pagamento IS NOT NULL),
 
     PRIMARY KEY(cod_matricula),
     FOREIGN KEY(codigo_trm) REFERENCES TURMA(codigo_trm),
