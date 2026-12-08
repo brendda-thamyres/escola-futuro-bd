@@ -4,7 +4,7 @@
 -------------------------------------------------------------
 -- soma das provas com a recuperação já aplicada
 CREATE OR REPLACE FUNCTION fn_soma_provas(p_cod_matricula INTEGER)
-RETURN NUMERIC AS $$
+RETURNS NUMERIC AS $$
 DECLARE
     v_qtd INTEGER;
     v_soma NUMERIC;
@@ -22,7 +22,7 @@ BEGIN
 
     SELECT nota_obtida
     INTO v_recu
-    FROM nota_obtida
+    FROM NOTA
     WHERE cod_matricula = p_cod_matricula AND tipo_avaliacao = 'Recuperacao';
 
     IF v_recu IS NOT NULL AND v_recu > v_menor THEN
