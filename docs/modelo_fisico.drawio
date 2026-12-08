@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="modelo_fisico" name="Modelo Físico">
-        <mxGraphModel dx="1640" dy="471" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1400" math="0" shadow="0">
+        <mxGraphModel dx="4470" dy="2859" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1400" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1980,9 +1980,6 @@
                 </mxCell>
                 <mxCell id="e9" edge="1" parent="1" source="r_aluno_telefone_matricula_al" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmandOne;startArrow=ERoneToMany;endFill=0;startFill=0;endSize=10;startSize=10;" target="r_aluno_matricula_al">
                     <mxGeometry relative="1" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=#999999;fillColor=#f5f5f5;spacing=8;" value="&lt;b&gt;Modelo Físico – Escola Futuro&lt;/b&gt;&lt;br&gt;SGBD de referência: PostgreSQL&lt;br&gt;SERIAL = inteiro autoincremento (matrículas/códigos gerados automaticamente)&lt;br&gt;PK = chave primária (sublinhada) · FK = chave estrangeira&lt;br&gt;Turma.(codigo_crs, codigo_mdl) → FK composta para Curso_Modulo&lt;br&gt;senha: VARCHAR(255) para armazenar hash" vertex="1">
-                    <mxGeometry height="130" width="480" x="1840" y="1000" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
