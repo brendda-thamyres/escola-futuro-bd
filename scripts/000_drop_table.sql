@@ -1,3 +1,9 @@
+DROP VIEW IF EXISTS vw_acesso_curso;
+
+DROP VIEW IF EXISTS vw_situacao_matricula;
+
+
+
 DROP TABLE IF EXISTS CERTIFICADO;
 
 DROP TABLE IF EXISTS NOTA;
@@ -24,3 +30,18 @@ DROP TABLE IF EXISTS CURSO;
 
 --- nota (brendda): optei por não usar CASCADE para que a exclusão de 
 --- tabelas seja explícita
+
+
+DROP FUNCTION IF EXISTS fn_nota_regras();
+
+DROP FUNCTION IF EXISTS fn_certificado_so_aprovado();
+
+DROP FUNCTION IF EXISTS fn_matricula_vagas();
+
+DROP FUNCTION IF EXISTS fn_matricula_prerequisito();
+
+DROP FUNCTION IF EXISTS fn_matricula_mesmo_curso();
+
+DROP FUNCTION IF EXISTS fn_matricula_desconto();
+
+drop FUNCTION IF EXISTS fn_soma_provas(INTEGER);
