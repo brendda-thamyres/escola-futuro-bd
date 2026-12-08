@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="modelo_fisico" name="Modelo Físico">
-        <mxGraphModel dx="1640" dy="471" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1400" math="0" shadow="0">
+        <mxGraphModel dx="803" dy="1016" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1400" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -945,7 +945,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="t_matricula" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Matricula" vertex="1">
-                    <mxGeometry height="238" width="480" x="1240" y="40" as="geometry"/>
+                    <mxGeometry height="236" width="480" x="1240" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_matricula_cod_matricula" parent="t_matricula" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;html=1;" value="" vertex="1">
                     <mxGeometry height="26" width="480" y="30" as="geometry"/>
@@ -971,30 +971,30 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_data_matricula" parent="t_matricula" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="56" as="geometry"/>
+                    <mxGeometry height="24" width="480" y="56" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_matricula_data_matricula_0" parent="r_matricula_data_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="60" as="geometry">
-                        <mxRectangle height="26" width="60" as="alternateBounds"/>
+                    <mxGeometry height="24" width="60" as="geometry">
+                        <mxRectangle height="24" width="60" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_data_matricula_1" parent="r_matricula_data_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="data_matricula" vertex="1">
-                    <mxGeometry height="26" width="170" x="60" as="geometry">
-                        <mxRectangle height="26" width="170" as="alternateBounds"/>
+                    <mxGeometry height="24" width="170" x="60" as="geometry">
+                        <mxRectangle height="24" width="170" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_data_matricula_2" parent="r_matricula_data_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=0;" value="DATE" vertex="1">
-                    <mxGeometry height="26" width="120" x="230" as="geometry">
-                        <mxRectangle height="26" width="120" as="alternateBounds"/>
+                    <mxGeometry height="24" width="120" x="230" as="geometry">
+                        <mxRectangle height="24" width="120" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_data_matricula_3" parent="r_matricula_data_matricula" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontStyle=2;" value="NOT NULL" vertex="1">
-                    <mxGeometry height="26" width="130" x="350" as="geometry">
-                        <mxRectangle height="26" width="130" as="alternateBounds"/>
+                    <mxGeometry height="24" width="130" x="350" as="geometry">
+                        <mxRectangle height="24" width="130" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_valor_pagamento" parent="t_matricula" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="82" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_matricula_valor_pagamento_0" parent="r_matricula_valor_pagamento" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
@@ -1017,7 +1017,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_data_pagamento" parent="t_matricula" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="108" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="106" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_matricula_data_pagamento_0" parent="r_matricula_data_pagamento" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
@@ -1040,7 +1040,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_status_pagamento" parent="t_matricula" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="134" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="132" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_matricula_status_pagamento_0" parent="r_matricula_status_pagamento" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
@@ -1063,7 +1063,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_codigo_trm" parent="t_matricula" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="160" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="158" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_matricula_codigo_trm_0" parent="r_matricula_codigo_trm" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="FK1" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
@@ -1086,7 +1086,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="r_matricula_matricula_al" parent="t_matricula" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="186" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="184" as="geometry"/>
                 </mxCell>
                 <mxCell id="r_matricula_matricula_al_0" parent="r_matricula_matricula_al" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="FK2" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
@@ -1109,7 +1109,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="u_matricula_0" parent="t_matricula" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=1;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="480" y="212" as="geometry"/>
+                    <mxGeometry height="26" width="480" y="210" as="geometry"/>
                 </mxCell>
                 <mxCell id="u_matricula_0_0" parent="u_matricula_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=center;spacingLeft=6;fontStyle=1;" value="UQ" vertex="1">
                     <mxGeometry height="26" width="60" as="geometry">
@@ -1980,9 +1980,6 @@
                 </mxCell>
                 <mxCell id="e9" edge="1" parent="1" source="r_aluno_telefone_matricula_al" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmandOne;startArrow=ERoneToMany;endFill=0;startFill=0;endSize=10;startSize=10;" target="r_aluno_matricula_al">
                     <mxGeometry relative="1" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=#999999;fillColor=#f5f5f5;spacing=8;" value="&lt;b&gt;Modelo Físico – Escola Futuro&lt;/b&gt;&lt;br&gt;SGBD de referência: PostgreSQL&lt;br&gt;SERIAL = inteiro autoincremento (matrículas/códigos gerados automaticamente)&lt;br&gt;PK = chave primária (sublinhada) · FK = chave estrangeira&lt;br&gt;Turma.(codigo_crs, codigo_mdl) → FK composta para Curso_Modulo&lt;br&gt;senha: VARCHAR(255) para armazenar hash" vertex="1">
-                    <mxGeometry height="130" width="480" x="1840" y="1000" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>

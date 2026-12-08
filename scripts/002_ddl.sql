@@ -179,6 +179,16 @@ CREATE TABLE NOTA
     FOREIGN KEY(cod_matricula) REFERENCES MATRICULA(cod_matricula)
 );
 
+-- índices parciais para recuperação e final
+-- maximo 1 rec e 1 final por matrícula
+CREATE UNIQUE INDEX uq_nota_recuperacao
+    ON NOTA(cod_matricula)
+    WHERE tipo_avaliacao = 'Recuperacao';
+
+CREATE UNIQUE INDEX uq_mota_final
+    ON NOTA(cod_matricula)
+    WHERE tipo_avaliacao = 'Final';
+
 --- CERTIFICADO
 CREATE TABLE CERTIFICADO
 (
