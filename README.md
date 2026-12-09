@@ -1,5 +1,8 @@
 # Sistema de Controle da Escola Futuro
 
+Grupo: Marina Nascimento Veiga, Brendda Thamyres Mendes Rodrigues, Ericksen Renan Araujo Fernandes, Gabriel Serra Bastos, Mika Marques do Santos Junior.
+
+
 Banco de dados do trabalho de **Banco de Dados I**: controle de cursos EAD da escola Futuro, com cursos, módulos, turmas, professores, alunos, matrículas, notas e certificados.
 
 - **SGBD:** PostgreSQL
